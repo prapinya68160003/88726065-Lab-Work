@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f5f0;
+            color: #3e3a36;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #51483f;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            color: #e2d8ca;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 12px;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 25px;
+        }
+
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: #685747;
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e8dfd3;
+            padding-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        a {
+            color: #8b7055;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+            width: 300px;
+            height: auto;
+            margin: 20px auto 0;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        caption {
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+
+        th, td {
+            border: 1px solid #ddd3c6;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eee7dd;
+            color: #51483f;
+        }
+
+        footer {
+            background-color: #51483f;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        a:focus-visible {
+            outline: 3px solid #a87942;
+            outline-offset: 3px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>แฟ้มสะสมผลงานและประวัติส่วนตัว</p>
+
+        <nav>
+            <a href="#about">ประวัติส่วนตัว</a>
+            <a href="#skills">ทักษะ</a>
+            <a href="#subjects">รายวิชา</a>
+            <a href="contact.html">ติดต่อเรา</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <p id="about">
+            ฉันชื่อ นางสาวปะรภิญญา พงสะพัง
+            กำลังศึกษารายวิชา
+            <strong>Front-End Web Development</strong>
+            และสนใจงานด้าน <em>UI/UX</em> เป็นพิเศษ
+        </p>
+
+        <section id="skills">
+            <h2>ทักษะที่กำลังศึกษา</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section id="subjects">
+            <h2>รายวิชาที่ลงทะเบียน</h2>
+
+            <table>
+                <caption>
+                    รายวิชาที่ลงทะเบียนภาคเรียนนี้
+                </caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">รหัสวิชา</th>
+                        <th scope="col">ชื่อวิชา</th>
+                        <th scope="col">หน่วยกิต</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>88726065</td>
+                        <td>Front-End Web Development</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>เว็บไซต์ที่เกี่ยวข้อง</h2>
+            <p>
+                มหาวิทยาลัยบูรพา :
+                <a href="https://www.buu.ac.th">
+                    Burapha University (BUU)
+                </a>
+            </p>
+
+            <img src="image.jpg" alt="ภาพประกอบพอร์ตโฟลิโอ">
+        </section>
+
+        <section>
+            <h2>คติประจำใจ</h2>
+            <p>"งานเยอะไม่ไหวแล้ว"</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2569 My Portfolio | Personal Website</p>
+    </footer>
+
+</body>
+</html>
